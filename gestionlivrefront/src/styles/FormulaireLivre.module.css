@@ -1,0 +1,40 @@
+.container {
+  padding: 20px;
+  max-width: 500px;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.champ {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.boutonEnregistrer {
+  padding: 10px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.boutonCreation {
+  background-color: #4CAF50;
+}
+
+.boutonModification {
+  background-color: #f39c12;
+}
